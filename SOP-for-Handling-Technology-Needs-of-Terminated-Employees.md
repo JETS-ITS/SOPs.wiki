@@ -1,4 +1,4 @@
-Standard Operating Procedure for Handling Technology Needs of Terminated Employees in Windows 10
+Standard Operating Procedure for Handling Technology Needs of Terminated Employees
 Objective:
 The purpose of this Standard Operating Procedure (SOP) is to ensure that all technology-related assets and access rights belonging to an employee who has been terminated are properly collected, secured, and, if necessary, deactivated or removed from the company's systems.
 
